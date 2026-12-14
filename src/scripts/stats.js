@@ -21,7 +21,7 @@ const buyItemAudioInverse = new SFX(
 
 //SATS OF THE PLAYER
 export const stats = {
-    points: 20000,
+    points: 0,
     multiplier: 1,
     baseValue: 1,
     clicksPerSecond: 0,
@@ -154,7 +154,6 @@ export const stats = {
 
         } else {
             buyItemAudioInverse.play();
-            alert("Totaly retarded from your part");
         }
     },
 
